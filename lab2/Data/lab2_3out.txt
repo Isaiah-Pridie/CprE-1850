@@ -1,0 +1,3 @@
+The value of 77/5 is 0.000000, using integer math
+The value of 2+3 is 0
+The value 1.0/22.0 is 1952257862
